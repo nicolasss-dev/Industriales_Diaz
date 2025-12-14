@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos basicos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO -->
+    <title>Industriales Diaz - El diseno cobra vida</title>
+    <meta name="description" content="Transformamos ideas en realidades tangibles y digitales. Desde manufactura de precision hasta identidades visuales impactantes.">
+    <meta name="keywords" content="Industriales, Diseno, Impresion 3D, Manufactura, Diseno Grafico, Chile">
+    <meta name="author" content="Industriales Diaz">
+    
+    <!-- Fuentes de Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Spline+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Iconos Material -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+    
+    <!-- Cloudflare Turnstile (Anti-spam) -->
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+    
+    <!-- Estilos principales -->
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <!-- Navegacion -->
+    <%- include('partials/navigation') %>
+
+    <!-- Alertas de error o exito -->
+    <% if (typeof error !== 'undefined' && error) { %>
+    <div class="alert alert--error" role="alert">
+        <span class="material-icons-round">error</span>
+        <p><%= error %></p>
+    </div>
+    <% } %>
+    
+    <% if (typeof success !== 'undefined' && success) { %>
+    <div class="alert alert--success" role="alert">
+        <span class="material-icons-round">check_circle</span>
+        <p><%= success %></p>
+    </div>
+    <% } %>
+
+    <main>
+        <!-- ================================================================
+             Hero Section
+             Seccion principal con titulo, descripcion y llamadas a la accion
+             ================================================================ -->
+        <section class="hero">
+            <!-- Patron de fondo decorativo -->
+            <div class="hero__background hero-pattern"></div>
+            
+            <div class="container hero__container">
+                <div class="hero__grid">
+                    <!-- Contenido de texto -->
+                    <div class="hero__content">
+                        <!-- Etiqueta destacada -->
+                        <div class="hero__badge">
+                            <span class="hero__badge-text">Diseno &amp; Manufactura</span>
+                        </div>
+                        
+                        <!-- Titulo principal -->
+                        <h1 class="hero__title">
+                            El diseno <br>
+                            <span class="gold-gradient-text">cobra vida</span>
+                        </h1>
+                        
+                        <!-- Descripcion -->
+                        <p class="hero__description">
+                            Transformamos ideas en realidades tangibles y digitales. 
+                            Desde manufactura de precision hasta identidades visuales impactantes.
+                        </p>
+                        
+                        <!-- Botones de accion -->
+                        <div class="hero__actions">
+                            <a href="#servicios" class="hero__btn hero__btn--primary">
+                                Explorar Servicios
+                                <span class="material-icons-round">arrow_forward</span>
+                            </a>
+                            <a href="#contacto" class="hero__btn hero__btn--secondary">
+                                Contactanos
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Imagen destacada -->
+                    <div class="hero__image-wrapper">
+                        <div class="hero__image-container">
+                            <img 
+                                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=750&fit=crop" 
+                                alt="Impresora 3D trabajando en un prototipo" 
+                                class="hero__image"
+                            >
+                            <div class="hero__image-overlay">
+                                <p class="hero__image-caption">Precision en cada detalle</p>
+                            </div>
+                        </div>
+                        <div class="hero__image-border"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             Seccion de Servicios
+             Soluciones divididas en Mundo Fisico y Mundo Digital
+             ================================================================ -->
+        <section class="services" id="servicios">
+            <div class="container">
+                <!-- Encabezado de la seccion -->
+                <div class="services__header">
+                    <h2 class="services__title">Nuestras Soluciones</h2>
+                    <div class="services__divider"></div>
+                    <p class="services__description">
+                        Ofrecemos un espectro completo de servicios divididos en el mundo 
+                        fisico y digital para potenciar tu marca o proyecto.
+                    </p>
+                </div>
+
+                <!-- Grid de servicios -->
+                <div class="services__grid">
+                    <!-- Tarjeta: Mundo Fisico -->
+                    <div class="service-card service-card--physical">
+                        <span class="service-card__bg-icon material-icons-round">precision_manufacturing</span>
+                        <div class="service-card__content">
+                            <!-- Icono y titulo -->
+                            <div class="service-card__icon">
+                                <span class="material-icons-round">build</span>
+                            </div>
+                            <h3 class="service-card__title">Mundo Fisico</h3>
+                            <p class="service-card__subtitle">Despachos en todo Chile</p>
+                            
+                            <!-- Lista de servicios -->
+                            <ul class="service-list">
+                                <li class="service-list__item">
+                                    <span class="material-icons-round service-list__icon">check_circle</span>
+                                    <div>
+                                        <h4 class="service-list__title">Impresion 3D</h4>
+                                        <p class="service-list__description">Prototipado rapido y piezas finales en resina y filamento.</p>
+                                    </div>
+                                </li>
+                                <li class="service-list__item">
+                                    <span class="material-icons-round service-list__icon">check_circle</span>
+                                    <div>
+                                        <h4 class="service-list__title">Servicio de Plotter</h4>
+                                        <p class="service-list__description">Corte de vinilo, planos arquitectonicos y gran formato.</p>
+                                    </div>
+                                </li>
+                                <li class="service-list__item">
+                                    <span class="material-icons-round service-list__icon">check_circle</span>
+                                    <div>
+                                        <h4 class="service-list__title">Manufactura de Producto</h4>
+                                        <p class="service-list__description">Creacion de merchandise y productos personalizados.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                            
+                            <!-- Imagen de referencia -->
+                            <div class="service-card__image-wrapper">
+                                <img 
+                                    src="https://images.unsplash.com/photo-1631545807171-424a62d37959?w=600&h=300&fit=crop" 
+                                    alt="Ejemplos de impresion 3D" 
+                                    class="service-card__image"
+                                >
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta: Mundo Digital -->
+                    <div class="service-card service-card--digital">
+                        <span class="service-card__bg-icon material-icons-round">computer</span>
+                        <div class="service-card__content">
+                            <!-- Icono y titulo -->
+                            <div class="service-card__icon">
+                                <span class="material-icons-round">auto_awesome</span>
+                            </div>
+                            <h3 class="service-card__title">Mundo Digital</h3>
+                            <p class="service-card__subtitle">Servicio Global / Remoto</p>
+                            
+                            <!-- Lista de servicios -->
+                            <ul class="service-list">
+                                <li class="service-list__item">
+                                    <span class="material-icons-round service-list__icon">check_circle</span>
+                                    <div>
+                                        <h4 class="service-list__title">Diseno Grafico</h4>
+                                        <p class="service-list__description">Branding, RRSS y papeleria corporativa.</p>
+                                    </div>
+                                </li>
+                                <li class="service-list__item">
+                                    <span class="material-icons-round service-list__icon">check_circle</span>
+                                    <div>
+                                        <h4 class="service-list__title">Diseno Industrial</h4>
+                                        <p class="service-list__description">Modelado 3D, renders y desarrollo tecnico.</p>
+                                    </div>
+                                </li>
+                                <li class="service-list__item">
+                                    <span class="material-icons-round service-list__icon">check_circle</span>
+                                    <div>
+                                        <h4 class="service-list__title">Edicion de Video</h4>
+                                        <p class="service-list__description">Post-produccion profesional para contenido digital.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                            
+                            <!-- Imagen de referencia -->
+                            <div class="service-card__image-wrapper">
+                                <img 
+                                    src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&h=300&fit=crop" 
+                                    alt="Espacio de trabajo de diseno grafico" 
+                                    class="service-card__image"
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             Seccion de Portafolio
+             Galeria de trabajos recientes
+             ================================================================ -->
+        <section class="portfolio" id="portafolio">
+            <div class="container">
+                <!-- Encabezado con enlace a portafolio completo -->
+                <div class="portfolio__header">
+                    <div>
+                        <h2 class="portfolio__title">Trabajos Recientes</h2>
+                        <p class="portfolio__description">Una muestra de nuestra calidad y dedicacion.</p>
+                    </div>
+                    <a href="#" class="portfolio__link">
+                        Ver portafolio completo 
+                        <span class="material-icons-round portfolio__link-icon">arrow_forward</span>
+                    </a>
+                </div>
+
+                <!-- Grid de proyectos -->
+                <div class="portfolio__grid">
+                    <!-- Proyecto 1 -->
+                    <div class="project-card">
+                        <img 
+                            src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=400&fit=crop" 
+                            alt="Prototipo automotriz impreso en 3D" 
+                            class="project-card__image"
+                        >
+                        <div class="project-card__overlay">
+                            <span class="project-card__category">Impresion 3D</span>
+                            <h3 class="project-card__title">Prototipado Automotriz</h3>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto 2 -->
+                    <div class="project-card">
+                        <img 
+                            src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=400&fit=crop" 
+                            alt="Diseno de identidad corporativa" 
+                            class="project-card__image"
+                        >
+                        <div class="project-card__overlay">
+                            <span class="project-card__category">Diseno Grafico</span>
+                            <h3 class="project-card__title">Rebranding Corporativo</h3>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto 3 -->
+                    <div class="project-card">
+                        <img 
+                            src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=400&h=400&fit=crop" 
+                            alt="Linea de tiempo de edicion de video" 
+                            class="project-card__image"
+                        >
+                        <div class="project-card__overlay">
+                            <span class="project-card__category">Edicion Video</span>
+                            <h3 class="project-card__title">Spot Publicitario Tech</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             Seccion de Contacto
+             Selector de metodo (Email o WhatsApp) con formularios condicionales
+             ================================================================ -->
+        <section class="contact" id="contacto">
+            <div class="container">
+                <div class="contact__card">
+                    <!-- Efectos de brillo decorativos -->
+                    <div class="contact__glow contact__glow--top"></div>
+                    <div class="contact__glow contact__glow--bottom"></div>
+                    
+                    <div class="contact__content">
+                        <h2 class="contact__title">Listo para comenzar?</h2>
+                        <p class="contact__description">
+                            Elige como prefieres contactarnos. Respondemos rapidamente por ambos canales.
+                        </p>
+                        
+                        <!-- Selector de metodo de contacto -->
+                        <div class="contact__method-selector">
+                            <button type="button" class="contact__method-btn contact__method-btn--active" data-method="email">
+                                <span class="material-icons-round">email</span>
+                                <span>Correo</span>
+                            </button>
+                            <button type="button" class="contact__method-btn" data-method="whatsapp">
+                                <span class="material-icons-round">chat</span>
+                                <span>WhatsApp</span>
+                            </button>
+                        </div>
+                        
+                        <!-- Panel de Correo Electronico -->
+                        <div class="contact__panel contact__panel--email contact__panel--active" id="panel-email">
+                            <form class="contact__form" action="/contacto" method="POST">
+                                <!-- Campo de nombre -->
+                                <div class="contact__input-group">
+                                    <label for="nombre" class="sr-only">Nombre</label>
+                                    <input 
+                                        type="text" 
+                                        id="nombre" 
+                                        name="nombre"
+                                        class="contact__input" 
+                                        placeholder="Tu nombre"
+                                        value="<%= typeof formData !== 'undefined' && formData.nombre ? formData.nombre : '' %>"
+                                    >
+                                </div>
+                                
+                                <!-- Campo de email -->
+                                <div class="contact__input-group">
+                                    <label for="email" class="sr-only">Correo electronico</label>
+                                    <input 
+                                        type="email" 
+                                        id="email" 
+                                        name="email"
+                                        class="contact__input" 
+                                        placeholder="tucorreo@ejemplo.com"
+                                        value="<%= typeof formData !== 'undefined' && formData.email ? formData.email : '' %>"
+                                        required
+                                    >
+                                </div>
+                                
+                                <!-- Campo de mensaje -->
+                                <div class="contact__input-group">
+                                    <label for="mensaje" class="sr-only">Mensaje</label>
+                                    <textarea 
+                                        id="mensaje" 
+                                        name="mensaje"
+                                        class="contact__input contact__textarea" 
+                                        placeholder="Cuentanos sobre tu proyecto..."
+                                        rows="3"
+                                    ><%= typeof formData !== 'undefined' && formData.mensaje ? formData.mensaje : '' %></textarea>
+                                </div>
+                                
+                                <!-- Widget de Cloudflare Turnstile -->
+                                <div class="contact__turnstile">
+                                    <div class="cf-turnstile" data-sitekey="<%= turnstileSiteKey %>"></div>
+                                </div>
+                                
+                                <button type="submit" class="contact__submit">
+                                    <span class="material-icons-round">send</span>
+                                    Enviar Solicitud
+                                </button>
+                            </form>
+                            <p class="contact__note">
+                                Respondemos generalmente en menos de 24 horas.
+                            </p>
+                        </div>
+                        
+                        <!-- Panel de WhatsApp -->
+                        <div class="contact__panel contact__panel--whatsapp" id="panel-whatsapp">
+                            <div class="contact__whatsapp-info">
+                                <div class="contact__whatsapp-icon">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                    </svg>
+                                </div>
+                                <h3 class="contact__whatsapp-title">Contacto Directo</h3>
+                                <p class="contact__whatsapp-text">
+                                    Escribenos directamente por WhatsApp para una respuesta inmediata. 
+                                    Atendemos de lunes a viernes, 9:00 a 18:00 hrs.
+                                </p>
+                                
+                                <!-- Campo opcional para mensaje personalizado -->
+                                <div class="contact__input-group">
+                                    <label for="wa-mensaje" class="sr-only">Mensaje para WhatsApp</label>
+                                    <textarea 
+                                        id="wa-mensaje" 
+                                        class="contact__input contact__textarea" 
+                                        placeholder="Escribe tu mensaje aqui (opcional)..."
+                                        rows="2"
+                                    ></textarea>
+                                </div>
+                                
+                                <a href="<%= typeof whatsappUrl !== 'undefined' ? whatsappUrl : '#' %>" 
+                                   class="contact__whatsapp-btn" 
+                                   id="whatsapp-link"
+                                   target="_blank" 
+                                   rel="noopener">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" class="contact__whatsapp-btn-icon">
+                                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                    </svg>
+                                    Abrir WhatsApp
+                                </a>
+                            </div>
+                            <p class="contact__note">
+                                Respuesta inmediata en horario laboral.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Script para cambiar entre metodos de contacto -->
+        <script>
+            // Selector de metodo de contacto (Email/WhatsApp)
+            document.addEventListener('DOMContentLoaded', function() {
+                const methodBtns = document.querySelectorAll('.contact__method-btn');
+                const panels = document.querySelectorAll('.contact__panel');
+                const waTextarea = document.getElementById('wa-mensaje');
+                const waLink = document.getElementById('whatsapp-link');
+                const baseWaUrl = '<%= typeof whatsappUrl !== "undefined" ? whatsappUrl : "#" %>';
+                
+                // Cambiar panel al hacer clic en boton
+                methodBtns.forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const method = this.dataset.method;
+                        
+                        // Actualizar botones activos
+                        methodBtns.forEach(b => b.classList.remove('contact__method-btn--active'));
+                        this.classList.add('contact__method-btn--active');
+                        
+                        // Mostrar panel correspondiente
+                        panels.forEach(panel => {
+                            panel.classList.remove('contact__panel--active');
+                            if (panel.id === 'panel-' + method) {
+                                panel.classList.add('contact__panel--active');
+                            }
+                        });
+                    });
+                });
+                
+                // Actualizar URL de WhatsApp con mensaje personalizado
+                if (waTextarea && waLink) {
+                    waTextarea.addEventListener('input', function() {
+                        const mensaje = this.value.trim();
+                        if (mensaje) {
+                            waLink.href = baseWaUrl.split('?')[0] + '?text=' + encodeURIComponent(mensaje);
+                        } else {
+                            waLink.href = baseWaUrl;
+                        }
+                    });
+                }
+            });
+        </script>
+    </main>
+
+    <!-- Footer -->
+    <%- include('partials/footer') %>
+</body>
+</html>

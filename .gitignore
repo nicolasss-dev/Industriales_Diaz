@@ -1,0 +1,35 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno (NUNCA subir a repositorio)
+.env
+.env.local
+.env.production
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Cache y archivos temporales
+.cache/
+.tmp/
+*.tmp
+*.temp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build y distribucion
+dist/
+build/

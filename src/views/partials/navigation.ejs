@@ -1,0 +1,30 @@
+<!-- 
+    Navegacion Principal
+    Barra de navegacion fija con logo, menu de enlaces y boton de cotizacion
+    Incluye menu hamburguesa para dispositivos moviles
+-->
+
+<nav class="navbar">
+    <div class="container navbar__container">
+        <!-- Logo y nombre de la empresa -->
+        <a href="/" class="navbar__brand">
+            <div class="navbar__logo">
+                <span class="navbar__logo-text"><span>N</span>D</span>
+            </div>
+            <span class="navbar__title">Industriales Diaz</span>
+        </a>
+
+        <!-- Menu de navegacion (visible en pantallas medianas y grandes) -->
+        <div class="navbar__menu">
+            <a href="#servicios" class="navbar__link">Servicios</a>
+            <a href="#portafolio" class="navbar__link">Portafolio</a>
+            <a href="#contacto" class="navbar__link">Contacto</a>
+            <a href="#contacto" class="navbar__cta">Cotizar</a>
+        </div>
+
+        <!-- Boton de menu hamburguesa (visible solo en moviles) -->
+        <button class="navbar__mobile-toggle" type="button" aria-label="Abrir menu">
+            <span class="material-icons-round">menu</span>
+        </button>
+    </div>
+</nav>
